@@ -3,9 +3,11 @@
 Shareable trip website for 4 friends from Hyderabad — Shimla & Manali, Jan 6–14, 2027.
 
 - Trains: Rajdhani 12437 out (3AC, Rs 12,520 for 4), Telangana 12724 back (3AC, Rs 7,580 for 4)
-- Buses: Rs 11,900 for 4 | Stays: Rs 10,645 for 4
-- Total: ~Rs 74,600–77,600 for 4, ~Rs 18,700–19,400 per person
+- Transport: Rs 11,300–12,300 for 4, incl. a private taxi for the Kullu day on Jan 12 (~Rs 3,000–4,000)
+- Stays: Rs 10,645 for 4
+- Total: ~Rs 74,000–81,600 for 4, ~Rs 18,500–20,400 per person
 - Brother's birthday in Shimla on Jan 8
+- Jan 12 is a full Kullu day: Raghunath Temple, Bhuttico shawls + Akhara Bazaar, rafting at Pirdi (not guaranteed in January — decide on the day, do not pre-pay), then Manikaran and Kasol
 
 Open `index.html` in a browser, or enable GitHub Pages (Settings → Pages → Deploy from branch, main) to host it.
 
